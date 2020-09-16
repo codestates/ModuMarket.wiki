@@ -6,7 +6,7 @@
 - 기획
   - [Requirements](https://github.com/codestates/Memory_log-client/wiki/New-requirements)
   - [SR단계](https://github.com/codestates/Memory_log-client/wiki/Prototype)
-  - [WireFrame](https://github.com/codestates/Memory_log-client/wiki/Wireframe)
+  - [Wireframe](https://github.com/codestates/Memory_log-client/wiki/Wireframe)
   - [Second](https://github.com/codestates/Memory_log-client/wiki/UI-Design)
   - Final
   - [API](https://github.com/codestates/Memory_log-client/wiki/API-Documents)
