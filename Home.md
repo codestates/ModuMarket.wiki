@@ -65,13 +65,13 @@
 <details>
 <summary>김현규</summary>
 <ul>
-<li><a href=https://github.com/khgkimhyungyu><img src=https://img.shields.io/badge/Github-khgkimhyungyu-181717?style=for-the-badge&logo=GitHub/></a></li>
+<li><a href=https://github.com/khgkimhyungyu><img src=https://img.shields.io/badge/Github-codeFabian-181717?style=for-the-badge&logo=GitHub/></a></li>
   <li>Position: Front-End</li>
   <li>Stack: React Native, React Navigation, React Hooks, Typescript</li>
   <li><span>Contributions</span>
     <ul>
       <li>
-    <strong>초기 맵 구현</strong>
+    <strong>초기 지도 구현</strong>
     <ul>
       <li>사용자 위치기반 Geolocation</li>
       <li>사용자 위치에 대한 마커 표시</li>
