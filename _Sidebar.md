@@ -6,7 +6,7 @@
 - 기획
   - [Requirements](https://github.com/codestates/Memory_log-client/wiki/New-requirements)
   - [First](https://github.com/codestates/Memory_log-client/wiki/Prototype)
-  - Second
+  - [Second](https://github.com/codestates/Memory_log-client/wiki/UI-Design)
   - Final
   - [API](https://github.com/codestates/Memory_log-client/wiki/API-Documents)
   - [FlowChart](https://github.com/codestates/Memory_log-client/wiki/Flow-Chart)
