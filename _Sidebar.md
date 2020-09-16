@@ -8,7 +8,7 @@
   - [Prototype](https://github.com/codestates/Memory_log-client/wiki/Prototype)
   - [Wireframe](https://github.com/codestates/Memory_log-client/wiki/Wireframe)
   - [UI Design](https://github.com/codestates/Memory_log-client/wiki/UI-Design)
-  - [Final]()
+  - [Final App View](https://github.com/codestates/Memory_log-client/wiki/Final-App-Screen)
   - [API](https://github.com/codestates/Memory_log-client/wiki/API-Documents)
   - [FlowChart](https://github.com/codestates/Memory_log-client/wiki/Flow-Chart)
 - StandUp Meeting
