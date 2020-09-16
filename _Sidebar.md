@@ -1,6 +1,6 @@
 - [홈](https://github.com/codestates/Memory_log-client/wiki)
 - 팀
-  - [WorkLog](https://github.com/codestates/Memory_log-client/wiki/%E2%9C%8F%EF%B8%8F)
+  - [Worklog](https://github.com/codestates/Memory_log-client/wiki/%E2%9C%8F%EF%B8%8F)
   - [Team Rule](https://github.com/codestates/Memory_log-client/wiki/%F0%9F%9B%A0)
 - 기획
   - [Requirements](https://github.com/codestates/Memory_log-client/wiki/Requirements)
