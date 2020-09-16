@@ -65,7 +65,7 @@
 <details>
 <summary>김현규</summary>
 <ul>
-<li><a href=https://github.com/khgkimhyungyu><img src=https://img.shields.io/badge/Github-codeFabian-181717?style=for-the-badge&logo=GitHub/></a></li>
+<li><a href=https://github.com/codeFabian><img src=https://img.shields.io/badge/Github-codeFabian-181717?style=for-the-badge&logo=GitHub/></a></li>
   <li>Position: Front-End</li>
   <li>Stack: React Native, React Navigation, React Hooks, Typescript</li>
   <li><span>Contributions</span>
