@@ -15,4 +15,4 @@
   - week2
   - week3
   - week4
-- 기술 레퍼런스
+- [기술 레퍼런스](https://github.com/codestates/Memory_log-client/wiki/References)
