@@ -9,6 +9,7 @@
   - Second
   - Final
   - [API](https://github.com/codestates/Memory_log-client/wiki/API-Documents)
+  - [FlowChart](https://github.com/codestates/Memory_log-client/wiki/Flow-Chart)
 - StandUp Meeting
   - week1
   - week2
