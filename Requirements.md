@@ -1,4 +1,5 @@
-# Requirements
+# 프로젝트 요구사항
+
 ### Bare minimum requirements
 ***하기 내용은 본 프로젝트의 최소 기능으로써 Demo Day 까지는 구현 될 예정입니다:***
 <div>
