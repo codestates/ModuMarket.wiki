@@ -10,9 +10,5 @@
   - [Final App View](https://github.com/codestates/Memory_log-client/wiki/Final-App-Screen)
   - [API](https://github.com/codestates/Memory_log-client/wiki/API-Documents)
   - [FlowChart](https://github.com/codestates/Memory_log-client/wiki/Flow-Chart)
-- StandUp Meeting
-  - week1
-  - week2
-  - week3
-  - week4
+
 - [기술 레퍼런스](https://github.com/codestates/Memory_log-client/wiki/References)
