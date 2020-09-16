@@ -67,7 +67,7 @@
 <ul>
 <li><a href=https://github.com/codeFabian><img src=https://img.shields.io/badge/Github-codeFabian-181717?style=for-the-badge&logo=GitHub/></a></li>
   <li>Position: Front-End</li>
-  <li>Stack: React Native, React Navigation, React Hooks, Typescript</li>
+  <li>Stack: React Native, React Navigation, React(Hook) Typescript</li>
   <li><span>Contributions</span>
     <ul>
       <li>
