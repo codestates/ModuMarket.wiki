@@ -3,7 +3,7 @@
   - [맡은 일](https://github.com/codestates/Memory_log-client/wiki/%E2%9C%8F%EF%B8%8F)
   - [Team Rule](https://github.com/codestates/Memory_log-client/wiki/%F0%9F%9B%A0)
 - 기획
-  - [Requirements](https://github.com/codestates/Memory_log-client/wiki/New-requirements)
+  - [Requirements](https://github.com/codestates/Memory_log-client/wiki/Requirements)
   - [Prototype](https://github.com/codestates/Memory_log-client/wiki/Prototype)
   - [Wireframe](https://github.com/codestates/Memory_log-client/wiki/Wireframe)
   - [UI Design](https://github.com/codestates/Memory_log-client/wiki/UI-Design)
