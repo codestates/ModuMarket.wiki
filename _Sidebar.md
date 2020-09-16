@@ -7,7 +7,7 @@
   - [Requirements](https://github.com/codestates/Memory_log-client/wiki/New-requirements)
   - [SR단계](https://github.com/codestates/Memory_log-client/wiki/Prototype)
   - [Wireframe](https://github.com/codestates/Memory_log-client/wiki/Wireframe)
-  - [Second](https://github.com/codestates/Memory_log-client/wiki/UI-Design)
+  - [UIdesign](https://github.com/codestates/Memory_log-client/wiki/UI-Design)
   - Final
   - [API](https://github.com/codestates/Memory_log-client/wiki/API-Documents)
   - [FlowChart](https://github.com/codestates/Memory_log-client/wiki/Flow-Chart)
