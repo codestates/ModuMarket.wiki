@@ -5,7 +5,7 @@
   - [Team Rule](https://github.com/codestates/Memory_log-client/wiki/New-teamrule)
 - 기획
   - [Requirements](https://github.com/codestates/Memory_log-client/wiki/New-requirements)
-  - First
+  - [First](https://github.com/codestates/Memory_log-client/wiki/Prototype)
   - Second
   - Final
   - [API](https://github.com/codestates/Memory_log-client/wiki/API-Documents)
