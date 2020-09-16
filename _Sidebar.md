@@ -8,7 +8,7 @@
   - First
   - Second
   - Final
-  - [API]()
+  - [API](https://github.com/codestates/Memory_log-client/wiki/API-Documents)
 - StandUp Meeting
   - week1
   - week2
