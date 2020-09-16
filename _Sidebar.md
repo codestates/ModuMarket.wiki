@@ -1,5 +1,5 @@
 - 홈
-  - 서비스 소개
+  - [서비스 소개](https://github.com/codestates/Memory_log-client/wiki/New-Home)
 - 팀 
   - 한 일
   - Team Rule
