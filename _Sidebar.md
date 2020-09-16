@@ -4,7 +4,7 @@
   - [한 일](https://github.com/codestates/Memory_log-client/wiki/New-%EC%86%8C%EA%B0%9C#-%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C-)
   - Team Rule
 - 기획
-  - Requirements
+  - [Requirements](https://github.com/codestates/Memory_log-client/wiki/New-requirements)
   - First
   - Second
   - Final
