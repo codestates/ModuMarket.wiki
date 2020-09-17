@@ -4,7 +4,7 @@
   - [Team Rule](https://github.com/codestates/Memory_log-client/wiki/%F0%9F%9B%A0)
 - 기획
   - [Requirements](https://github.com/codestates/Memory_log-client/wiki/Requirements)
-  - [DB schmea](https://github.com/codestates/Memory.log-Client/wiki/DB-Schema)
+  - [DB schema](https://github.com/codestates/Memory.log-Client/wiki/DB-Schema)
   - [Prototype](https://github.com/codestates/Memory_log-client/wiki/Prototype)
   - [Wireframe](https://github.com/codestates/Memory_log-client/wiki/Wireframe)
   - [UI Design](https://github.com/codestates/Memory_log-client/wiki/UI-Design)
