@@ -21,7 +21,7 @@ Feat: Add get data api function
 ## Lint 규칙
 * semistandard 를 따릅니다.
 
-* 주요 규칙
+주요 규칙
 - space는 두 칸, 탭 사용 x
 - 오직 single quote만 사용, 템플릿 리터럴은 표현식 사용할때만 사용하세요.
 - var 는 사용하지 않습니다.
@@ -30,7 +30,7 @@ Feat: Add get data api function
   - 위 링크의 룰에서 오직 한 가지만 예외입니다. 세미 콜론 사용을 허용합니다.
 
 
-# 브랜치 이름 형식
+## 브랜치 이름 형식
 |종류|사용패턴|특징|
 |---|---|---|
 |main|main|프로덕션 스냅샷 <br/> 가장 최신의 배포된 버전|
