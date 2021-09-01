@@ -36,8 +36,7 @@ Feat: Add get data api function
 |feature|feature/이슈번호-이름 <br/> feature/1-branch-name|dev에 병합|
 |hotfix|hotfix/이슈번호 <br/> hotfix/#911|메인에 병합|
 
- ![image](https://s3.ap-northeast-2.amazonaws.com/urclass-images/pJ5_jg0sV-1630329526031.jpeg)
-
+![](https://s3.ap-northeast-2.amazonaws.com/urclass-images/pJ5_jg0sV-1630329526031.jpeg)
 
 ## PR 형식
 
