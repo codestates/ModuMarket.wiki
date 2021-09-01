@@ -47,7 +47,7 @@ Feat: Add get data api function
 [Client] / #88 / edit: readme
 ```
 - PR 본문
-아래 형식을 복사해 Github Pull Request 의 템플릿으로 지정하세요.
+- 아래 형식을 복사해 Github Pull Request 의 템플릿으로 지정하세요.
 ```
 ### PR 타입(하나 이상의 PR 타입을 선택해주세요)
 -[] 기능 추가
