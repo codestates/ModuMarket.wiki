@@ -1,46 +1,33 @@
 # 프로젝트 요구사항
 
-### Bare minimum requirements
-***하기 내용은 본 프로젝트의 최소 기능으로써 Demo Day 까지는 구현 될 예정입니다:***
-<div>
-  <div><strong>Features</strong></div>
-  <ul>
-    <li>Camera 기능</li>
-    <li>사진에 노트 작성</li>
-    <li>찍은 사진 유저의 스토리보드에 올리는거</li>
-    <li>로그인 기능 (회원가입, 로그인, 로그아웃)</li>
-  </ul>
-</div>
+## Bare minimum requirements
+
+- 스마트폰 카메라를 이용한 촬영 기능 (핵심 feature)
+  - 추억을 사진으로 저장하기 위함
+- 사진에 노트 작성 기능
+  - 해당 사진에 대한 간단한 기록을 남기기 위함
+- 촬영한 사진을 사용자의 추억 저장소에 올리는 기능
+  - 추억 저장소(스토리보드): 사용자가 촬영한 사진을 한꺼번에 앨범 형태로 보는 화면
+- 로그인 기능 (회원가입, 로그인, 로그아웃)
 
 
 
-### Advanced
-<div>
-  <div><strong>Features</strong></div>
-  <ul>
-    <li>지도에 마킹 (사진 위치에 따라 표시해주는 기능)</li>
-    <li>친구 추가 / 삭제 기능</li>
-    <li>친구 스토리보드 보기</li>
-    <li>User Setting
-      <ul>
-        <li>프로필 사진</li>
-        <li>다크 모드</li>
-      </ul>
-    </li>
-  </ul>
-</div>
+## Advanced
 
-### Nightmare
-<div>
-  <div><strong>Features<strong></div>
-  <ul>
-   <li>
-    여행지 추천
-     <ul>
-       <li>약 두가지 장소 50km 이내</li>
-     </ul>
-   </li>
-    <li>자동 다크모드</li>
-    <li>음성 녹음 기능</li>
-  </ul>
-</div>
+- 지도로 촬영 위치를 보는 기능
+  - 핀으로 마킹
+- 친구 추가/삭제 기능
+- 친구의 추억저장소 보기 기능
+- 사용자 프로필 설정
+  - 프로필 사진 수정
+    - 업로드 기능을 이용할 예정
+  - 다크 모드
+
+## Nightmare
+
+- 여행지 추천
+  - 별도의 API 이용
+  - 위치 기반으로 50km 이내 추천
+- OS 설정에 다른 자동 다크 모드
+- 음성 노트 기능
+  - 사진과 관련해서 글 대신 올릴 수 있게
