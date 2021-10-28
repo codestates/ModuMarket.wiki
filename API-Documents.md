@@ -1,6 +1,6 @@
 # API Document
 [Memory.log API Documents](https://app.gitbook.com/@spaces-1/s/memorylo/)
-※ 위와같이 링크를 넣게 될 경우, 반드시 "접근권한"을 공개로 해주셔야 합니다.
+<br/> ※ 위와같이 링크를 넣게 될 경우, 반드시 "접근권한"을 공개로 해주셔야 합니다.
 
 <img src=https://user-images.githubusercontent.com/48914716/87520278-b4a43380-c6bd-11ea-81bf-cc699d302622.jpeg width=260 height=564/>
 <img src=https://user-images.githubusercontent.com/48914716/87520282-b5d56080-c6bd-11ea-98d7-2df1bdffea5f.jpeg width=260 height=564/>
