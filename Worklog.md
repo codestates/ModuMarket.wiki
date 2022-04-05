@@ -1,11 +1,11 @@
 
 <h1> 어떤 일을 하였나요?  </h1>
-토글을 클릭해주세요! 
+토글을 클릭하면 각 멤버가 한 일들을 자세히 살펴 볼 수 있습니다. 
 <br>
 <br>
 <br>
 <details>
-<summary>김소현</summary>
+<summary>권형안</summary>
 <ul>
 <li><a href=https://github.com/sokim1616><img src=https://img.shields.io/badge/Github-sokim1616-181717?style=for-the-badge&logo=GitHub/></a></li>
   <li>Position: Full Stack</li>
@@ -47,7 +47,7 @@
 </details>
 <br>
 <details>
-<summary>경두현</summary>
+<summary>박보미</summary>
 <ul>
 <li>
 <a href=https://github.com/kyung-douhyun><img src=https://img.shields.io/badge/Github-kyungdouhyun-181717?style=for-the-badge&logo=GitHub/></a></li>
@@ -71,7 +71,7 @@
 </details>
 <br>
 <details>
-<summary>김현규</summary>
+<summary>송혜원</summary>
 <ul>
 <li><a href=https://github.com/codeFabian><img src=https://img.shields.io/badge/Github-codeFabian-181717?style=for-the-badge&logo=GitHub/></a></li>
   <li>Position: Front-End</li>
@@ -105,7 +105,7 @@
 </details>
 <br>
 <details>
-<summary>변민우</summary>
+<summary>유태의</summary>
 <ul>
   <li><a href=https://github.com/bombamong><img src=https://img.shields.io/badge/Github-bombamong-181717?style=for-the-badge&logo=GitHub/></a> 
  </li>
