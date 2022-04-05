@@ -2,6 +2,7 @@
 - 팀
   - [Worklog](https://github.com/codestates/Udada/wiki/✏%EF%B8%8F)
   - [Team Rule](https://github.com/codestates/Udada/wiki/🛠)
+  - [Team Stack](https://github.com/codestates/Udada/wiki/🛠)
 - 기획
   - [Requirements](https://github.com/codestates/Udada/wiki/Requirements)
   - [DB schema](https://github.com/codestates/Udada/wiki/DB-Schema)
