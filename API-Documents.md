@@ -10,3 +10,10 @@
 - google callback : GET - https://Udada/user/google/callback
 
 - 유저 정보 요청 : GET - https://Udada/user
+
+# POST API
+- 구직 게시물 쓰기 : POST - https://Udada/jobserachpost
+- 구인 게시물 쓰기 : POST - https://Udada/jobofferpost
+
+- 최근 5개 구직 게시물 조회 : GET - https://Udada/jobserachpost/page
+- 최근 5개 구인 게시물 조회 : GET - https://Udada/jobofferpost/page
