@@ -1,13 +1,3 @@
 # Wireframe
-![image](https://user-images.githubusercontent.com/91913869/161704303-608a8074-fb74-4459-8ab0-4ae6fd14ddab.png)
-![image](https://user-images.githubusercontent.com/91913869/161704422-b7d41488-56dd-4e15-ab6d-771ead633e78.png)
-![image](https://user-images.githubusercontent.com/91913869/161704504-3944fb27-938e-4860-b552-553a042d91f0.png)
-![image](https://user-images.githubusercontent.com/91913869/161704571-04d39e34-9a6f-4102-9e86-3e8f56867f81.png)
-![image](https://user-images.githubusercontent.com/71679085/161709485-4494237d-60d1-4048-8dca-34247ee23726.png)
-![image](https://user-images.githubusercontent.com/91913869/161704773-15d7ad38-554f-4cae-b50f-4daaf0f10cc7.png)
-![image](https://user-images.githubusercontent.com/91913869/161704963-b22af287-6224-46d8-a32c-58d08085e938.png)
-![image](https://user-images.githubusercontent.com/91913869/161705500-0fb01e7e-b509-4f29-b717-e82da74ed9a4.png)
-![image](https://user-images.githubusercontent.com/91913869/161705673-e8da037b-e5f9-40d4-8cdb-ae7ecd294c4e.png)
-![image](https://user-images.githubusercontent.com/91913869/161705736-a976f9a7-2f5f-4a68-8cb6-57ac1c983b47.png)
-![image](https://user-images.githubusercontent.com/91913869/161705870-bd15685b-b1fa-4e7a-a6cd-51e0c65ee4b9.png)
-![image](https://user-images.githubusercontent.com/91913869/161705938-686f6aef-4218-4b6c-9986-5ca27aee15bf.png)
+## 메인페이지 첫화면
+![image](https://user-images.githubusercontent.com/71679085/161781929-5452d603-1099-4982-a6d1-73a0839abb34.png)
