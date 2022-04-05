@@ -17,3 +17,6 @@
 
 - 최근 5개 구직 게시물 조회 : GET - https://Udada/jobserachpost/page
 - 최근 5개 구인 게시물 조회 : GET - https://Udada/jobofferpost/page
+
+# REVIEW API
+- 후기 조회 : GET - https://Udada/review => database 후기 테이블에서 데이터 가져와서 렌더링
