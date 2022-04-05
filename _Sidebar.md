@@ -1,7 +1,7 @@
 - [홈](https://github.com/codestates/Udada/wiki)
 - 팀
   - [Worklog](https://github.com/codestates/Udada/wiki)
-  - [Team Rule](https://github.com/codestates/Udada/wiki)
+  - [Team Rule](https://github.com/codestates/Udada/wiki/🛠)
 - 기획
   - [Requirements](https://github.com/codestates/Udada/wiki/Requirements)
   - [DB schema](https://github.com/codestates/Udada/wiki/DB-Schema)
