@@ -1,6 +1,6 @@
 - [홈](https://github.com/codestates/Udada/wiki)
 - 팀
-  - [Worklog](https://github.com/codestates/Udada/wiki)
+  - [Worklog](https://github.com/codestates/Udada/wiki/✏%EF%B8%8F)
   - [Team Rule](https://github.com/codestates/Udada/wiki/🛠)
 - 기획
   - [Requirements](https://github.com/codestates/Udada/wiki/Requirements)
