@@ -3,7 +3,7 @@
 # 프로젝트 소개:
 
 ## LOGO
-![Uploading image.png…]()
+![logo](https://media.discordapp.net/attachments/916577427147337773/960707178812039240/unknown.png)
 
 
 ## About
