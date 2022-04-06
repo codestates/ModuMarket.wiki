@@ -20,7 +20,7 @@
 ![image](https://user-images.githubusercontent.com/71679085/161783336-e0f442bc-baa9-4945-ae9a-2f87ba963573.png)
 ### 로그인
 ![image](https://user-images.githubusercontent.com/71679085/161783427-2dc40312-6998-4300-8fac-a1818fdf680e.png)
-### 유저정보
+### 마이페이지
 ![image](https://user-images.githubusercontent.com/71679085/161783513-bbd0efb1-f68c-46e2-b0ae-e16cbc73d4cd.png)
 ![image](https://user-images.githubusercontent.com/71679085/161783739-84a8a8b1-9fb8-4409-ad4a-4070eab5e4af.png)
 ### 예약현황
