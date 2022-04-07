@@ -32,7 +32,9 @@
 ### 예약현황
 ![image](https://user-images.githubusercontent.com/71679085/161783843-7083ecf3-23c1-431e-8a8b-a679942bb393.png)
 ![image](https://user-images.githubusercontent.com/71679085/161783950-692fc811-d2f5-4914-947c-550f60ee9fe4.png)
-![image](https://user-images.githubusercontent.com/71679085/161783996-cb2d228f-cd9b-495d-8f3d-3ebf12e7a164.png)
+![image](https://user-images.githubusercontent.com/71679085/162124988-13d6cc26-5c53-47d1-8e93-bed53bd109dc.png)
+![image](https://user-images.githubusercontent.com/71679085/162125010-1def625f-ca41-41f4-ac42-d2faa141b79e.png)
+
 
 
 
