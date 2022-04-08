@@ -28,15 +28,16 @@
 ![image](https://user-images.githubusercontent.com/71679085/161782778-b939800f-787e-4ecd-ab70-9e8b7b708ac2.png)
 
 ### 펫시터 회원가입
-<img width="727" alt="petsitter-signup" src="https://user-images.githubusercontent.com/63045252/162352128-e0c7fa96-7f94-4577-a5c6-526c834fef03.png">
-<img width="726" alt="petsitter-signup2" src="https://user-images.githubusercontent.com/63045252/162352155-4b1a0809-0291-4366-b62e-8bcaebbfb88b.png">
+![image](https://user-images.githubusercontent.com/71679085/162387770-9fd8ff13-14d3-4b2d-a3f3-3c6ce1d79127.png)
+![image](https://user-images.githubusercontent.com/71679085/162387868-6324119f-4103-462e-b38d-b8e49e3f67f1.png)
 
 ### 펫맘 회원가입
-<img width="605" alt="petuser-signup1" src="https://user-images.githubusercontent.com/63045252/162352258-052b848d-9c8b-4a28-a745-29782e6729ac.png">
-<img width="609" alt="petuser-signup2" src="https://user-images.githubusercontent.com/63045252/162352227-eafcacc8-4391-4ed2-bee9-d679b63fc2ce.png">
+![image](https://user-images.githubusercontent.com/71679085/162387972-6904f526-8b87-44e5-8983-9b66cfa0a17e.png)
+![image](https://user-images.githubusercontent.com/71679085/162388053-6017a6a0-f17a-429b-af85-16633ccefaf2.png)
 
 ### 로그인
 ![image](https://user-images.githubusercontent.com/71679085/162124644-4e142a62-03de-4e9e-875d-95b5f426f937.png)
+
 ### 마이페이지
 <img width="515" alt="pet-mypage" src="https://user-images.githubusercontent.com/63045252/162352425-c7861750-7975-4ce7-98c3-37d6b30b0bfa.png">
 
