@@ -108,7 +108,7 @@
     <ul>
       <li>Signin (non-social login)</li>
           </ul>
-  </li>
+
 
 </ul>
 </li>
