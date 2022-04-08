@@ -5,4 +5,4 @@
 
 
 
-url : https://dbdiagram.io/d/624bd0e8d043196e39f78cac
+[DB Schema 바로가기](https://dbdiagram.io/d/624bd0e8d043196e39f78cac)
