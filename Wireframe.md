@@ -16,7 +16,7 @@
 
 ### 일자리구하기 페이지
 ![image](https://user-images.githubusercontent.com/71679085/162124189-3c4db470-39cc-477b-856a-7cf150b9e701.png)
-![image](https://user-images.githubusercontent.com/71679085/162124268-6bdeee14-5520-4555-b2ca-b8eff0976a2d.png)
+![image](https://user-images.githubusercontent.com/71679085/162386450-9594b6c5-955b-4803-9cc2-f6c1c606fae0.png)
 
 ### 일자리 구하기 완료 모달
 ![image](https://user-images.githubusercontent.com/71679085/162124316-f6a5b137-f94b-4499-8a18-7756e056a978.png)
