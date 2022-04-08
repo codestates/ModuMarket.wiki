@@ -27,5 +27,6 @@
 
 ## Architecture
 
-<img width="439" alt="first-project-stack" src="https://user-images.githubusercontent.com/63045252/162349956-05640f48-a90f-45f8-b2aa-16f0e013fab9.png">
+<img width="401" alt="스크린샷 2022-04-08 오후 4 14 02" src="https://user-images.githubusercontent.com/63045252/162383902-5ca59e83-3105-4469-9f57-259d69373c61.png">
+
 
