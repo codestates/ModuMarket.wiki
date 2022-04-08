@@ -3,8 +3,7 @@
 # 프로젝트 소개:
 
 ## LOGO
-![logo](https://media.discordapp.net/attachments/916577427147337773/960709247417593876/unknown.png)
-
+![logo](https://user-images.githubusercontent.com/71679085/162352035-14f94162-98eb-49c5-88ff-0e8c78100efe.png)
 
 ## About
 계속되는 야근으로 반려동물과 놀아주지 못할 때,
