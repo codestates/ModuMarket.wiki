@@ -85,10 +85,11 @@
         <ul>
           <li> 표시되는 메세지와 클릭시 실행되는 함수 props 로 받는 컴퍼넌트</li>
         </ul>
+ <li> 웹 전체 UI/UX 디자인</li>
        </li>
 
     
-      <li> 웹 전체 UI/UX 디자인</li>
+     
     </ul>
 </ul>
 </details>
@@ -108,7 +109,6 @@
     <ul>
       <li>Signin (non-social login)</li>
           </ul>
-
 
 </ul>
 </li>
