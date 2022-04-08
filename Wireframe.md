@@ -39,11 +39,13 @@
 ![image](https://user-images.githubusercontent.com/71679085/162124644-4e142a62-03de-4e9e-875d-95b5f426f937.png)
 ### 마이페이지
 <img width="515" alt="pet-mypage" src="https://user-images.githubusercontent.com/63045252/162352425-c7861750-7975-4ce7-98c3-37d6b30b0bfa.png">
+
 ![image](https://user-images.githubusercontent.com/71679085/161783739-84a8a8b1-9fb8-4409-ad4a-4070eab5e4af.png)
 
 ### 예약현황
 #### 펫맘 예약화면
 <img width="508" alt="pet-booking" src="https://user-images.githubusercontent.com/63045252/162352480-cf76a8ae-7af6-456c-a246-69cc4b3edaac.png">
+
 <img width="518" alt="petuser-booking" src="https://user-images.githubusercontent.com/63045252/162352494-4284317f-f782-4460-9797-66f05f2b11a7.png">
 
 #### 펫시터 예약화면
