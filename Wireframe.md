@@ -3,7 +3,7 @@
 
 ### 펫시터구하기 페이지
 ![image](https://user-images.githubusercontent.com/71679085/162123720-82945761-81d8-4ca0-8f45-ec41a187a276.png)
-![image](https://user-images.githubusercontent.com/71679085/162123802-ebbc30bd-2a4f-4977-b6c4-8b98754a46d1.png)
+![image](https://user-images.githubusercontent.com/71679085/162386219-27fc3dc2-ee09-45f5-82cc-b4212c50ba4f.png)
 
 ### 펫시터 구하기 완료 모달
 ![image](https://user-images.githubusercontent.com/71679085/162123847-521be001-b095-4896-ae72-8c086b393b00.png)
