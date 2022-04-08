@@ -87,9 +87,9 @@
         </ul>
        </li>
 
-    </ul>
+    
       <li> 웹 전체 UI/UX 디자인</li>
-    </ol>
+    </ul>
 </ul>
 </details>
 <br>
@@ -100,7 +100,7 @@
  </li>
   <li>Position: Back-End</li>
   <li>Stack: NODE js, EXPRESS, MYSql, Sequelize, API. AWS 배포</li>
-  <li><span>Contributions</span></li>
+  <li><span>Contributions</span>
 <ul>
  
     <li>프로젝트 전체적인 흐름 및 태스크 관리</li>
