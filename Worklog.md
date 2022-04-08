@@ -90,7 +90,6 @@
 
     
      
-    </ul>
 </ul>
 </details>
 <br>
@@ -102,15 +101,13 @@
   <li>Position: Back-End</li>
   <li>Stack: NODE js, EXPRESS, MYSql, Sequelize, API. AWS 배포</li>
   <li><span>Contributions</span>
-<ul>
- 
+   <ul>
     <li>프로젝트 전체적인 흐름 및 태스크 관리</li>
     <strong>회원가입, 로그인, 로그아웃 기능구현</strong>
     <ul>
       <li>Signin (non-social login)</li>
           </ul>
-
-</ul>
+    </ul>
 </li>
 </ul>
 </details>
