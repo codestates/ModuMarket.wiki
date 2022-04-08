@@ -1,7 +1,7 @@
 # DB Schema
 
 
-<img width="814" alt="2022-04-08_16-54-17" src="https://user-images.githubusercontent.com/93849618/162391327-0de6443c-bf33-456d-9e8c-e062fffdd84e.png">
+<img width="833" alt="2022-04-08_17-08-10" src="https://user-images.githubusercontent.com/93849618/162393396-d0c61953-ca0b-4a8c-acd8-10e34c44567d.png">
 
 
 
