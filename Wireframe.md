@@ -9,7 +9,7 @@
 ![image](https://user-images.githubusercontent.com/71679085/162123847-521be001-b095-4896-ae72-8c086b393b00.png)
 
 ### 펫시터구하기 모달창
-![image](https://user-images.githubusercontent.com/71679085/162123900-d9667b6e-f709-4dab-835e-f3378bde90e4.png)
+![image](https://user-images.githubusercontent.com/71679085/162389119-21831097-123a-4f2f-bf4b-a9d54ed99b9b.png)
 
 ### 로그인하지않은 유저 모달창
 ![image](https://user-images.githubusercontent.com/71679085/162124007-0164e697-6b2e-4679-a8a7-323b2189a453.png)
