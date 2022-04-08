@@ -44,7 +44,7 @@
 <summary>박보미</summary>
 <ul>
 <li>
-<a href=https://github.com/parkbomi-77><img src=https://img.shields.io/badge/Github-parkbomi-77-904BD4?style=for-the-badge&logo=GitHub/></a></li>
+<a href=https://github.com/parkbomi-77><img src=https://img.shields.io/badge/Github-parkbomi_77-904BD4?style=for-the-badge&logo=GitHub/></a></li>
   <li>Position: Front-End</li>
   <li>Stack</li>
 <p> React-Hooks, Javascript, Css, Html</p>
