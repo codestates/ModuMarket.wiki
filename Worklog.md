@@ -43,7 +43,6 @@
       <li> 서버 라우팅</li>
       <li> jwt token을 이용한 인증 보안 설정</li>
 
-    </ul>
 
 </details>
 <br>
