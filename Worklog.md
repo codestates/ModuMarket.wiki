@@ -11,7 +11,7 @@
   <li>Position: Front-end</li>
   <li>Stack: React, Redux, Javascript, Css, Html</li>
   <li><span>Contributions</span>
-
+<ul>
       <li>
     <strong>Front</strong>
     <ul>
@@ -23,7 +23,7 @@
       <li> </li>
       </li>
     </ul>
-</ul>
+
 
 </details>
 <br>
