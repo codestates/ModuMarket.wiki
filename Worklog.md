@@ -7,7 +7,7 @@
 <details>
 <summary>권형안</summary>
 <ul>
-<li><a href=https://github.com/HyeongAn><img src=https://img.shields.io/badge/Github-HyeongAn-904BD4?style=for-the-badge&logo=GitHub/></a></li>
+<li><a href=https://github.com/HyeongAn><img src=https://img.shields.io/badge/Github-HyeongAn-b7e000?style=for-the-badge&logo=GitHub/></a></li>
   <li>Position: Full Stack</li>
   <li>Stack: NODE js, EXPRESS, MYSql, Sequelize, React</li>
   <li><span>Contributions</span>
