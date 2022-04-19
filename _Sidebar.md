@@ -12,6 +12,7 @@
   - [UI Design](https://github.com/codestates/ModuMarket/wiki/UI-Design)
   - [Final App View](https://github.com/codestates/ModuMarket/wiki/Final-App-Screen)
   - [API](https://github.com/codestates/ModuMarket/wiki/API-Documents)
+  - [Flow Chart](https://github.com/codestates/ModuMarket/wiki/API-Documents)
  
 
 - [기술 레퍼런스](https://github.com/codestates/ModuMarket/wiki/References)
