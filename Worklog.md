@@ -44,7 +44,7 @@
       <li> jwt token을 이용한 인증 보안 설정</li>
 
     </ul>
-</ul>
+
 </details>
 <br>
 <details>
