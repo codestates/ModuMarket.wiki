@@ -8,53 +8,42 @@
 <summary>권형안</summary>
 <ul>
 <li><a href=https://github.com/HyeongAn><img src=https://img.shields.io/badge/Github-HyeongAn-b7e000?style=for-the-badge&logo=GitHub/></a></li>
-  <li>Position: Full Stack</li>
-  <li>Stack: NODE js, EXPRESS, MYSql, Sequelize, React</li>
+  <li>Position: Front-end</li>
+  <li>Stack: React, Redux, Javascript, Css, Html</li>
   <li><span>Contributions</span>
     <ul>
       <li>
-    <strong>Basic</strong>
-    <ul>
-      <li>전체적인 웹 디자인 및 figma 작업</li>
-      </li>
-    </ul>
-<ul>
-<li>
     <strong>Front</strong>
     <ul>
-      <li>추후 추가 예정</li>
+      <li>프로젝트 전체적인 흐름 및 태스크 관리</li>
+      <li>전체적인 웹 디자인 및 figma 작업</li>
+      <li> 공고글 목록 불러오기 페이지 구현</li>
+      <li> 공고글 작성 페이지 구현</li>
+      <li> </li>
+      <li> </li>
+      </li>
     </ul>
-  </li>  
-</ul>
-<ul>
-<li>
-    <strong>Back</strong>
-    <ul>
-      <li> 서버 사이드(All)</li>
-      <li> MYSql-Sequelize-CLI 구성</li>
-      <li> DB스키마 구성</li>
-      <li> 서버 라우팅</li>
-      <li> jwt token을 이용한 인증 보안 설정</li>
-    </ul>
-  </li>  
-</ul>
+
+
 </details>
 <br>
 <details>
 <summary>박보미</summary>
 <ul>
 <li>
-<a href=https://github.com/parkbomi-77><img src=https://img.shields.io/badge/Github-parkbomi_77-904BD4?style=for-the-badge&logo=GitHub/></a></li>
-  <li>Position: Front-End</li>
+<a href=https://github.com/parkbomi-77><img src=https://img.shields.io/badge/Github-parkbomi_77-b7e000?style=for-the-badge&logo=GitHub/></a></li>
+  <li>Position: Back-End</li>
   <li>Stack</li>
-<p> React-Hooks, Javascript, Css, Html</p>
+<p> NODE.js, EXPRESS, jwt</p>
   <li><span>Contributions</span>
     <ul>
-      <li>전체적인 웹 디자인 및 figma 작업</li>
-      <li> 펫 시터 목록불러오기 페이지 구현</li>
-      <li> 펫 유저 목록 불러오기 페이지 구현</li>
-      <li> 펫 시터 및 유저에 사용되는 프로필 컴포넌트</li>
-      <li> 앱 전체 UI/UX 디자인</li>
+      <li>웹 서비스 전체 아이디어 기획</li>
+      <li> 서버 사이드(All)</li>
+      <li> DB스키마 구성</li>
+      <li> 서버 라우팅</li>
+      <li> jwt token을 이용한 인증 보안 설정</li>
+
+      
     </ul>
 </ul>
 </details>
@@ -62,12 +51,11 @@
 <details>
 <summary>송혜원</summary>
 <ul>
-<li><a href=https://github.com/Hojewl><img src=https://img.shields.io/badge/Github-Hojewl-904BD4?style=for-the-badge&logo=GitHub/></a></li>
+<li><a href=https://github.com/Hojewl><img src=https://img.shields.io/badge/Github-Hojewl-b7e000?style=for-the-badge&logo=GitHub/></a></li>
   <li>Position: Front-End</li>
-  <li>Stack:  React-Hooks, Javascript, Css, Html</li>
+  <li>Stack:  React, Redux, Javascript, Css, Html</li>
   <li><span>Contributions</span>
     <ul>
-      <li>아이디어 기획</li>
       <li>
     <strong>메인 페이지 구현</strong>
     <ul>
@@ -77,7 +65,7 @@
   </li>
       <ul>
       <li>
-    <strong>회원가입, Login, 마이페이지 구현(예정)</strong>
+    <strong>회원가입, Login, 마이페이지 구현</strong>
     <ul>
       <li>마이페이지 사용자 정보 수정 기능 구현</li>
       </li>
@@ -96,13 +84,13 @@
 <details>
 <summary>유태의</summary>
 <ul>
-  <li><a href=https://github.com/cookiemiro><img src=https://img.shields.io/badge/Github-cookiemiro-904BD4?style=for-the-badge&logo=GitHub/></a> 
+  <li><a href=https://github.com/cookiemiro><img src=https://img.shields.io/badge/Github-cookiemiro-b7e000?style=for-the-badge&logo=GitHub/></a> 
  </li>
   <li>Position: Back-End</li>
-  <li>Stack: NODE js, EXPRESS, MYSql, Sequelize, API. AWS 배포</li>
+  <li>Stack: NODE.js, EXPRESS, API, AWS 배포</li>
   <li><span>Contributions</span>
    <ul>
-    <li>프로젝트 전체적인 흐름 및 태스크 관리</li>
+    <li></li>
     <strong>회원가입, 로그인, 로그아웃 기능구현</strong>
     <ul>
       <li>Signin (non-social login)</li>
