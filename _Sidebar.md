@@ -6,6 +6,7 @@
 - 기획
   - [Requirements](https://github.com/codestates/ModuMarket/wiki/Requirements)
   - [DB schema](https://github.com/codestates/ModuMarket/wiki/DB-Schema)
+  - [Sitemap](https://github.com/codestates/ModuMarket/wiki/Site-Map)
   - [Prototype](https://github.com/codestates/ModuMarket/wiki/Prototype)
   - [Wireframe](https://github.com/codestates/ModuMarket/wiki/Wireframe)
   - [UI Design](https://github.com/codestates/ModuMarket/wiki/UI-Design)
