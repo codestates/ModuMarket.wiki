@@ -2,31 +2,34 @@
 
 ## Front-end
 - React
+- Redux
 - HTML
-- CSS
+- CSS, SCSS
 - Javascript
+- axios
 
 ## Back-end
-- AWS
 - express
 - jwt
 - sequelize
-- mysql
+- mongoDB
 - node.js
+- socket.io
 
 ## 배포
 - aws deploy
 - aws ec2
 - aws s3
+- aws RDS
 
 ## 협업툴
-- notion
 - github 
 - git
 - figma
 
 ## Architecture
+<img width="565" alt="기술스택 이미지" src="https://user-images.githubusercontent.com/63045252/164248306-9b42e396-2b74-44b5-a685-70f719ab294b.png">
 
-<img width="401" alt="스크린샷 2022-04-08 오후 4 14 02" src="https://user-images.githubusercontent.com/63045252/162383902-5ca59e83-3105-4469-9f57-259d69373c61.png">
+
 
 
