@@ -13,7 +13,4 @@
   - [Final App View](https://github.com/codestates/ModuMarket/wiki/Final-App-Screen)
   - [API](https://github.com/codestates/ModuMarket/wiki/API-Documents)
   - [Flow Chart](https://github.com/codestates/ModuMarket/wiki/Flow-Chart)
- 
-
-- [기술 레퍼런스](https://github.com/codestates/ModuMarket/wiki/References)
 
