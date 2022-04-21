@@ -28,8 +28,7 @@
 - figma
 
 ## Architecture
-<img width="565" alt="기술스택 이미지" src="https://user-images.githubusercontent.com/63045252/164248306-9b42e396-2b74-44b5-a685-70f719ab294b.png">
-
+<img width="556" alt="기술스택 이미지" src="https://user-images.githubusercontent.com/63045252/164348192-9ba5dcf1-d2ab-4b70-b155-6d37cf7f1aa9.png">
 
 
 
