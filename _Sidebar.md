@@ -10,6 +10,6 @@
   - [Prototype](https://github.com/codestates/ModuMarket/wiki/Prototype)
   - [Wireframe](https://github.com/codestates/ModuMarket/wiki/Wireframe)
   - [Final Web View](https://github.com/codestates/ModuMarket/wiki/Final-Web-Screen)
-  - [API](https://github.com/codestates/ModuMarket/wiki/API-Documents)
+  - [API-Documents](https://github.com/codestates/ModuMarket/wiki/API-Documents)
   - [Flow Chart](https://github.com/codestates/ModuMarket/wiki/Flow-Chart)
 
