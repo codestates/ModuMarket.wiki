@@ -11,7 +11,7 @@
 ## Back-end
 - express
 - jwt
-- sequelize
+- mongoose
 - mongoDB
 - node.js
 - socket.io
