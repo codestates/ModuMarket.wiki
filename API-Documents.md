@@ -1,1 +1,1 @@
-🛠[API Reference](https://modumarket.gitbook.io/api-docs/)
+🛠[API Reference](https://app.gitbook.com/o/nL6GkL1b3SyV6V89uxBc/s/jFI3TKH1G9VycJmhswfL/reference/api-reference/user-api)
