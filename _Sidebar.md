@@ -3,6 +3,8 @@
   - [Worklog](https://github.com/codestates/ModuMarket/wiki/Worklog)
   - [Team Rule](https://github.com/codestates/ModuMarket/wiki/%F0%9F%9B%A0Team-Rule)
   - [Team Stack](https://github.com/codestates/ModuMarket/wiki/Stack)
+  - [회의록](https://github.com/codestates/ModuMarket/projects/3)
+  - [Dev-Log](https://github.com/codestates/ModuMarket/projects/1)
 - 기획
   - [Requirements](https://github.com/codestates/ModuMarket/wiki/Requirements)
   - [DB schema](https://github.com/codestates/ModuMarket/wiki/DB-Schema)
