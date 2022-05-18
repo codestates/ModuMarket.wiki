@@ -38,10 +38,12 @@
   <li><span>Contributions</span>
     <ul>
       <li>웹 서비스 전체 아이디어 기획</li>
-      <li> 서버 사이드(All)</li>
-      <li> DB스키마 구성</li>
-      <li> 서버 라우팅</li>
-      <li> jwt token을 이용한 인증 보안 설정</li>
+      <li> MongoDB(mongoose ODM)를 이용한 DB 스키마 설계 및 구현</li>
+      <li> Socket.io로 프론트, 백엔드 연결과 채팅창 CSS 구현</li>
+      <li> jwt를 이용한 로그인 여부에 따른 서비스이용 권한 부여</li>
+      <li> 동네위치별 공고글 분류하여 프론트로 응답</li>
+      <li> 공고글 마감기한, 모집완료, 최소인원에 따른 서비스이용 제한 구현</li>
+      <li> 소셜 로그인, 로그아웃(Kakao, github) 구현</li>
 
 
 </details>
