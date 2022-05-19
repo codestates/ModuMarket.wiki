@@ -34,7 +34,7 @@
 <a href=https://github.com/parkbomi-77><img src=https://img.shields.io/badge/Github-parkbomi_77-b7e000?style=for-the-badge&logo=GitHub/></a></li>
   <li>Position: Back-End</li>
   <li>Stack</li>
-<p> NODE.js, EXPRESS, jwt</p>
+<p> NODE.js, EXPRESS, jwt, javascript, MongoDB, Mongoose, soket.io</p>
   <li><span>Contributions</span>
     <ul>
       <li>웹 서비스 전체 아이디어 기획</li>
