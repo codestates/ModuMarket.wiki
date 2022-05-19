@@ -20,7 +20,6 @@
 - aws deploy
 - aws ec2
 - aws s3
-- aws RDS
 
 ## 협업툴
 - github 
