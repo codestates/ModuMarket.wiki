@@ -4,7 +4,7 @@
 - React
 - Redux
 - HTML
-- CSS, SCSS
+- CSS, Styled-components
 - Javascript
 - axios
 
